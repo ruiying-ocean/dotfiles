@@ -20,3 +20,4 @@ for f in zsh/.zshenv zsh/.zprofile zsh/.zshrc vim/.vimrc git/.gitconfig; do
 done
 link git/ignore "$HOME/.config/git/ignore"
 link nvim "$HOME/.config/nvim"
+link karabiner "$HOME/.config/karabiner"

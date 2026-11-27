@@ -35,6 +35,10 @@ Project libraries belong in that project's `package.json` and `package-lock.json
 
 `nvim/` is a [LazyVim](https://www.lazyvim.org) config, linked to `~/.config/nvim`. Plugins install themselves on first launch at the versions pinned in `nvim/lazy-lock.json`; commit that file after `:Lazy update`. `vim/.vimrc` is only for plain `vim`, which Neovim does not read.
 
+## Karabiner-Elements
+
+`karabiner/` is linked to `~/.config/karabiner` as a whole folder: Karabiner saves `karabiner.json` by replacing the file, which would break a link to the file alone. Edits made in the Karabiner Settings app land in the repo, so review `git diff` before committing. Its `automatic_backups/` and `assets/` are gitignored. After a Karabiner update, approve its new background item in System Settings → General → Login Items & Extensions, or no remapping happens.
+
 ## Agent skills
 
 Skills for Codex and Claude Code live in their own private repo, cloned as `~/.agents`:
