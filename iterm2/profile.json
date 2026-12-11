@@ -1,0 +1,16 @@
+{
+  "Profiles": [
+    {
+      "Name": "Dotfiles",
+      "Guid": "BF1A3B99-AF55-42CE-BBAC-3A282EB4B505",
+      "Dynamic Profile Parent Name": "Default",
+      "Normal Font": "OpenMono-Regular 17",
+      "Keyboard Map": {
+        "0x62-0x100000-0xb-0x1": { "Action": 10, "Apply Mode": 0, "Escaping": 2, "Text": "b", "Version": 2 },
+        "0x64-0x100000-0x2-0x1": { "Action": 10, "Apply Mode": 0, "Escaping": 2, "Text": "d", "Version": 2 },
+        "0x66-0x100000-0x3-0x1": { "Action": 10, "Apply Mode": 0, "Escaping": 2, "Text": "f", "Version": 2 },
+        "0x7f-0x100000": { "Action": 11, "Text": "0x1b 0x7f" }
+      }
+    }
+  ]
+}

@@ -21,3 +21,4 @@ done
 link git/ignore "$HOME/.config/git/ignore"
 link nvim "$HOME/.config/nvim"
 link karabiner "$HOME/.config/karabiner"
+link iterm2/profile.json "$HOME/Library/Application Support/iTerm2/DynamicProfiles/dotfiles.json"

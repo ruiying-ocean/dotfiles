@@ -39,6 +39,10 @@ Project libraries belong in that project's `package.json` and `package-lock.json
 
 `karabiner/` is linked to `~/.config/karabiner` as a whole folder: Karabiner saves `karabiner.json` by replacing the file, which would break a link to the file alone. Edits made in the Karabiner Settings app land in the repo, so review `git diff` before committing. Its `automatic_backups/` and `assets/` are gitignored. After a Karabiner update, approve its new background item in System Settings → General → Login Items & Extensions, or no remapping happens.
 
+## iTerm2
+
+`iterm2/profile.json` is a [dynamic profile](https://iterm2.com/documentation-dynamic-profiles.html) named "Dotfiles". It inherits from the "Default" profile, sets the font to OpenMono (install it separately; it is not in `Brewfile`) and makes Cmd-b, Cmd-f, Cmd-d and Cmd-Delete send Meta, as in Emacs: back a word, forward a word, delete the next word, delete the previous word. On a new Mac, select it once in Settings → Profiles → Other Actions → Set as Default. Change its mappings in the JSON file, not in the Settings window.
+
 ## Agent skills
 
 Skills for Codex and Claude Code live in their own private repo, cloned as `~/.agents`:
@@ -55,7 +59,7 @@ The repo holds only what is shared by every machine. Anything that belongs to on
 
 | File                | For                                                                    |
 | ------------------- | ---------------------------------------------------------------------- |
-| `~/.zprofile.local` | PATH entries, env vars, API keys, overrides (`MAMBA_ROOT_PREFIX`, `ZSH_COMPINIT_FLAGS=-u` when Homebrew is owned by another account) |
+| `~/.zprofile.local` | PATH entries, env vars, API keys, overrides (`MAMBA_ROOT_PREFIX`) |
 | `~/.zshrc.local`    | interactive hooks (nvm, conda, juliaup, …) and aliases                  |
 
 Installers such as `conda init` or juliaup append to `~/.zshrc`, which is a symlink into this repo. Check `git diff` before committing, and move anything machine-specific into `~/.zshrc.local`.
