@@ -41,7 +41,7 @@ Project libraries belong in that project's `package.json` and `package-lock.json
 
 ## iTerm2
 
-`iterm2/profile.json` is a [dynamic profile](https://iterm2.com/documentation-dynamic-profiles.html) named "Dotfiles". It inherits from the "Default" profile, sets the font to OpenMono (install it separately; it is not in `Brewfile`) and makes Cmd-b, Cmd-f, Cmd-d and Cmd-Delete send Meta, as in Emacs: back a word, forward a word, delete the next word, delete the previous word. On a new Mac, select it once in Settings → Profiles → Other Actions → Set as Default. Change its mappings in the JSON file, not in the Settings window.
+`iterm2/profile.json` is a [dynamic profile](https://iterm2.com/documentation-dynamic-profiles.html) named "Dotfiles". It inherits from the "Default" profile, sets the font to [OpenMono](https://github.com/anomalyco/openmono) (`install.sh` downloads it if missing) and makes Cmd-b, Cmd-f, Cmd-d and Cmd-Delete send Meta, as in Emacs: back a word, forward a word, delete the next word, delete the previous word. On a new Mac, select it once in Settings → Profiles → Other Actions → Set as Default. Change its mappings in the JSON file, not in the Settings window.
 
 ## Agent skills
 
